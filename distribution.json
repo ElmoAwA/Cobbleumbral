@@ -42,11 +42,11 @@
       "type": "OTHER"
     },
     {
-      "name": "Cobblemon-fabric-1.8.2+1.21.1.jar",
+      "name": "Cobblemon-fabric-1.8.4+1.21.1.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/Cobblemon-fabric-1.8.2%2B1.21.1.jar",
-      "sha1": "1a8ec812b2e7b392ac60801c910d3128d0bbb432",
-      "size": 139317851,
+      "url": "https://launcher.cobbleumbral.fun/mods/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+      "size": 139966403,
       "type": "OTHER"
     },
     {
@@ -74,11 +74,11 @@
       "type": "OTHER"
     },
     {
-      "name": "CobblemonTrialsEdition-fabric-2.2.0.jar",
+      "name": "CobblemonTrialsEdition-fabric-3.0.1.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/CobblemonTrialsEdition-fabric-2.2.0.jar",
-      "sha1": "c5ca82d4e8c1d32d46c69355263c9bd79451140f",
-      "size": 273973,
+      "url": "https://launcher.cobbleumbral.fun/mods/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "sha1": "24190c08d766935ddbd843e321a1f4c609e1d81b",
+      "size": 528867,
       "type": "OTHER"
     },
     {
@@ -87,30 +87,6 @@
       "url": "https://launcher.cobbleumbral.fun/mods/Cobbreeding-fabric-2.4.1.jar",
       "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
       "size": 477771,
-      "type": "OTHER"
-    },
-    {
-      "name": "combatesumbral-torneos-cliente-1.8.0.jar",
-      "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/combatesumbral-torneos-cliente-1.8.0.jar",
-      "sha1": "9ee2679c6cb64374d35828948d71c214208e89db",
-      "size": 65155,
-      "type": "OTHER"
-    },
-    {
-      "name": "entity_model_features-3.3.11-1.21-fabric.jar",
-      "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/entity_model_features-3.3.11-1.21-fabric.jar",
-      "sha1": "484d51ba5c1efcfb511e2f8db7c0974e66d594fb",
-      "size": 652846,
-      "type": "OTHER"
-    },
-    {
-      "name": "entity_texture_features-7.2.5-1.21-fabric.jar",
-      "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/entity_texture_features-7.2.5-1.21-fabric.jar",
-      "sha1": "726958e34edf7b424d7254d73d214caeedd15737",
-      "size": 799948,
       "type": "OTHER"
     },
     {
@@ -130,11 +106,11 @@
       "type": "OTHER"
     },
     {
-      "name": "fightorflight-fabric-0.11.1.jar",
+      "name": "fightorflight-fabric-0.11.3.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/fightorflight-fabric-0.11.1.jar",
-      "sha1": "a4228aff3c2494fa8652bc81c88d25e8ace04f1d",
-      "size": 1460721,
+      "url": "https://launcher.cobbleumbral.fun/mods/fightorflight-fabric-0.11.3.jar",
+      "sha1": "b5760bd2a7a80a0c21f26c96855bd8541511deee",
+      "size": 1481485,
       "type": "OTHER"
     },
     {
@@ -162,11 +138,11 @@
       "type": "OTHER"
     },
     {
-      "name": "guiaumbral-1.0.0-publico.jar",
+      "name": "InterfazUmbral-3.0.0.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/guiaumbral-1.0.0-publico.jar",
-      "sha1": "1b4d73752afa8de2cf6394cb08b1825a2a5b5ddb",
-      "size": 66414,
+      "url": "https://launcher.cobbleumbral.fun/mods/InterfazUmbral-3.0.0.jar",
+      "sha1": "82a9c67acccb1b94be96b3cb193bdf90f2703bb7",
+      "size": 316379,
       "type": "OTHER"
     },
     {
@@ -194,14 +170,6 @@
       "type": "OTHER"
     },
     {
-      "name": "lambdynamiclights-4.8.11+1.21.1.jar",
-      "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/lambdynamiclights-4.8.11%2B1.21.1.jar",
-      "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
-      "size": 2023375,
-      "type": "OTHER"
-    },
-    {
       "name": "lootr-fabric-1.21.1-1.11.38.124.jar",
       "path": "mods/",
       "url": "https://launcher.cobbleumbral.fun/mods/lootr-fabric-1.21.1-1.11.38.124.jar",
@@ -218,11 +186,11 @@
       "type": "OTHER"
     },
     {
-      "name": "mega_showdown-fabric-1.3.1+1.8.2+1.21.1-release.jar",
+      "name": "mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/mega_showdown-fabric-1.3.1%2B1.8.2%2B1.21.1-release.jar",
-      "sha1": "fbb113c49ce448853b1dd28a0c3665608c330434",
-      "size": 20266478,
+      "url": "https://launcher.cobbleumbral.fun/mods/mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar",
+      "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01",
+      "size": 20276173,
       "type": "OTHER"
     },
     {
@@ -242,11 +210,43 @@
       "type": "OTHER"
     },
     {
+      "name": "PlayerAnimationLibFabric-1.1.6+mc.1.21.1.jar",
+      "path": "mods/",
+      "url": "https://launcher.cobbleumbral.fun/mods/PlayerAnimationLibFabric-1.1.6%2Bmc.1.21.1.jar",
+      "sha1": "f33384448a9d3271b77ba61d658dc90f40949578",
+      "size": 1154772,
+      "type": "OTHER"
+    },
+    {
+      "name": "PokeBuilder-client-fabric-1.4.0.jar",
+      "path": "mods/",
+      "url": "https://launcher.cobbleumbral.fun/mods/PokeBuilder-client-fabric-1.4.0.jar",
+      "sha1": "bab8a19bf14dc303a9114db88a893f1df20d4ea7",
+      "size": 8283,
+      "type": "OTHER"
+    },
+    {
       "name": "pokeviewapi-client-0.2.0cobblemon1.8.jar",
       "path": "mods/",
       "url": "https://launcher.cobbleumbral.fun/mods/pokeviewapi-client-0.2.0cobblemon1.8.jar",
       "sha1": "c845b3b46cf2280afadb5281716aa1abf612e3bd",
       "size": 70547,
+      "type": "OTHER"
+    },
+    {
+      "name": "polymer-bundled-0.9.19+1.21.1.jar",
+      "path": "mods/",
+      "url": "https://launcher.cobbleumbral.fun/mods/polymer-bundled-0.9.19%2B1.21.1.jar",
+      "sha1": "15a58f43a672ed486bee4f7983ae8ff566a6b5e7",
+      "size": 1705944,
+      "type": "OTHER"
+    },
+    {
+      "name": "skinlayers3d-fabric-1.11.2-mc1.21.1.jar",
+      "path": "mods/",
+      "url": "https://launcher.cobbleumbral.fun/mods/skinlayers3d-fabric-1.11.2-mc1.21.1.jar",
+      "sha1": "6212fcbad4758912fd461a92584c99d860437255",
+      "size": 1988649,
       "type": "OTHER"
     },
     {
