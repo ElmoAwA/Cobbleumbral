@@ -82,14 +82,6 @@
       "type": "OTHER"
     },
     {
-      "name": "CobbleUmbral ModPack.rar",
-      "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/CobbleUmbral%20ModPack.rar",
-      "sha1": "8f79577b46b607ffbefec3087694b10648ab749b",
-      "size": 179302588,
-      "type": "OTHER"
-    },
-    {
       "name": "Cobbreeding-fabric-2.4.1.jar",
       "path": "mods/",
       "url": "https://launcher.cobbleumbral.fun/mods/Cobbreeding-fabric-2.4.1.jar",
