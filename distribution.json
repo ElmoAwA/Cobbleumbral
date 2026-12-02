@@ -82,6 +82,14 @@
       "type": "OTHER"
     },
     {
+      "name": "CobbleUmbral ModPack.rar",
+      "path": "mods/",
+      "url": "https://launcher.cobbleumbral.fun/mods/CobbleUmbral%20ModPack.rar",
+      "sha1": "8f79577b46b607ffbefec3087694b10648ab749b",
+      "size": 179302588,
+      "type": "OTHER"
+    },
+    {
       "name": "Cobbreeding-fabric-2.4.1.jar",
       "path": "mods/",
       "url": "https://launcher.cobbleumbral.fun/mods/Cobbreeding-fabric-2.4.1.jar",
@@ -138,11 +146,11 @@
       "type": "OTHER"
     },
     {
-      "name": "InterfazUmbral-3.0.2.jar",
+      "name": "InterfazUmbral-3.0.3.jar",
       "path": "mods/",
-      "url": "https://launcher.cobbleumbral.fun/mods/InterfazUmbral-3.0.2.jar",
-      "sha1": "b05c85050aa6844cfbf9e9e420f5829c6e901462",
-      "size": 392872,
+      "url": "https://launcher.cobbleumbral.fun/mods/InterfazUmbral-3.0.3.jar",
+      "sha1": "3a0a00edbb310726491f524ae566dc4ba66613dc",
+      "size": 396583,
       "type": "OTHER"
     },
     {
