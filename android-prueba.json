@@ -1,0 +1,11 @@
+{
+  "versionCode": 10,
+  "versionName": "1.6.3",
+  "cambios": "La app se actualiza desde dentro, con su barra de descarga, y se corrigió un cierre al actualizar.",
+  "url": "https://github.com/ElmoAwA/Cobbleumbral/releases/download/android-1.6.3/CobbleUmbral-Launcher-1.6.3.apk",
+  "tamano": 82464210,
+  "huella": "854e3f8fb55a073e5cff12913a30a81b300c1d3e",
+  "urlUniversal": "https://github.com/ElmoAwA/Cobbleumbral/releases/download/android-1.6.3/CobbleUmbral-Launcher-1.6.3-universal.apk",
+  "tamanoUniversal": 130621128,
+  "huellaUniversal": "e2aeeebeb4875e2f0ed5ab7deaab5cfdbc4c816e"
+}
